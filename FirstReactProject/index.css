@@ -1,0 +1,12 @@
+.card{
+    height: 250px;
+    width: 350px;
+    background-color: aqua;
+    color: blueviolet;
+    font-weight: bold;
+    padding: 1.5px ;
+    padding-top: 1px;
+    margin: 20px;
+    padding-left: 90px;
+
+}
